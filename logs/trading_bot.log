@@ -1,0 +1,114 @@
+2026-05-01T00:54:29 | INFO     | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-01T00:54:29 | INFO     | werkzeug | [33mPress CTRL+C to quit[0m
+2026-05-01T00:54:36 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 00:54:36] "GET / HTTP/1.1" 200 -
+2026-05-01T00:54:36 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 00:54:36] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-01T00:56:21 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T00:56:21 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=LIMIT qty=1 price=14 stop=None
+2026-05-01T00:56:21 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T00:56:24 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 79
+2026-05-01T00:56:24 | ERROR    | trading_bot.orders | API error placing order: [-1021] Timestamp for this request is outside of the recvWindow.
+2026-05-01T00:56:24 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 00:56:24] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T00:58:15 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T00:58:15 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=MARKET qty=1 price=None stop=None
+2026-05-01T00:58:15 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T00:58:16 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 200 None
+2026-05-01T00:58:16 | INFO     | trading_bot.orders | Order response: {'orderId': 13095784082, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'gVUm5cmdPS5yZmR82dderH', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '1.0000', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777622298992}
+2026-05-01T00:58:16 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 00:58:16] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:04:41 | INFO     | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-01T01:04:41 | INFO     | werkzeug | [33mPress CTRL+C to quit[0m
+2026-05-01T01:04:48 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:04:48] "GET / HTTP/1.1" 200 -
+2026-05-01T01:05:22 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:05:22 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=LIMIT qty=2 price=90000 stop=None
+2026-05-01T01:05:22 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:05:23 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 65
+2026-05-01T01:05:23 | ERROR    | trading_bot.orders | API error placing order: [-4016] Limit price can't be higher than 80925.22.
+2026-05-01T01:05:23 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:05:23] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:05:44 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:05:44 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=LIMIT qty=2 price=80700 stop=None
+2026-05-01T01:05:44 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:05:44 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 46
+2026-05-01T01:05:44 | ERROR    | trading_bot.orders | API error placing order: [-2019] Margin is insufficient.
+2026-05-01T01:05:44 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:05:44] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:06:11 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:06:11 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=LIMIT qty=2 price=80900 stop=None
+2026-05-01T01:06:11 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:06:11 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 46
+2026-05-01T01:06:11 | ERROR    | trading_bot.orders | API error placing order: [-2019] Margin is insufficient.
+2026-05-01T01:06:11 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:06:11] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:06:18 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:06:18 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=LIMIT qty=8 price=80900 stop=None
+2026-05-01T01:06:18 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:06:18 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 46
+2026-05-01T01:06:18 | ERROR    | trading_bot.orders | API error placing order: [-2019] Margin is insufficient.
+2026-05-01T01:06:18 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:06:18] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:06:21 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:06:21 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=LIMIT qty=1 price=80900 stop=None
+2026-05-01T01:06:22 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:06:22 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 46
+2026-05-01T01:06:22 | ERROR    | trading_bot.orders | API error placing order: [-2019] Margin is insufficient.
+2026-05-01T01:06:22 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:06:22] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:07:17 | INFO     | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-01T01:07:17 | INFO     | werkzeug | [33mPress CTRL+C to quit[0m
+2026-05-01T01:07:19 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:07:19] "GET / HTTP/1.1" 200 -
+2026-05-01T01:07:31 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:07:31] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:07:48 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:07:48 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=LIMIT qty=1 price=80900 stop=None
+2026-05-01T01:07:48 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:07:48 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 46
+2026-05-01T01:07:48 | ERROR    | trading_bot.orders | API error placing order: [-2019] Margin is insufficient.
+2026-05-01T01:07:48 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:07:48] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:07:55 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:07:55 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=MARKET qty=1 price=None stop=None
+2026-05-01T01:07:55 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:07:55 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 46
+2026-05-01T01:07:55 | ERROR    | trading_bot.orders | API error placing order: [-2019] Margin is insufficient.
+2026-05-01T01:07:55 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:07:55] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:08:02 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:08:02 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=MARKET qty=1 price=None stop=None
+2026-05-01T01:08:02 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:08:02 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 46
+2026-05-01T01:08:02 | ERROR    | trading_bot.orders | API error placing order: [-2019] Margin is insufficient.
+2026-05-01T01:08:02 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:08:02] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:08:12 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:08:12 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=MARKET qty=0.00001 price=None stop=None
+2026-05-01T01:08:12 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:08:12 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 76
+2026-05-01T01:08:12 | ERROR    | trading_bot.orders | API error placing order: [-1111] Precision is over the maximum defined for this asset.
+2026-05-01T01:08:12 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:08:12] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:08:18 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:08:18 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=MARKET qty=0.0001 price=None stop=None
+2026-05-01T01:08:18 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:08:18 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 400 99
+2026-05-01T01:08:18 | ERROR    | trading_bot.orders | API error placing order: [-4164] Order's notional must be no smaller than 50 (unless you choose reduce only).
+2026-05-01T01:08:18 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:08:18] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:08:21 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:08:21 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stop=None
+2026-05-01T01:08:21 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:08:22 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 200 None
+2026-05-01T01:08:22 | INFO     | trading_bot.orders | Order response: {'orderId': 13095817854, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'Ve4x6gF6zrwwUC9AoA9uPY', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777622905120}
+2026-05-01T01:08:22 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:08:22] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:08:40 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:08:40 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=SELL type=MARKET qty=2 price=None stop=None
+2026-05-01T01:08:40 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:08:40 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 200 None
+2026-05-01T01:08:40 | INFO     | trading_bot.orders | Order response: {'orderId': 13095818861, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'GcWa0HAIyv7GWZhsSfdCAS', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '2.0000', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777622923432}
+2026-05-01T01:08:40 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:08:40] "POST /api/order HTTP/1.1" 200 -
+2026-05-01T01:11:11 | INFO     | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-01T01:11:11 | INFO     | werkzeug | [33mPress CTRL+C to quit[0m
+2026-05-01T01:11:15 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:11:15] "GET / HTTP/1.1" 200 -
+2026-05-01T01:15:48 | INFO     | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-01T01:15:48 | INFO     | werkzeug | [33mPress CTRL+C to quit[0m
+2026-05-01T01:16:07 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:16:07] "GET / HTTP/1.1" 200 -
+2026-05-01T01:16:23 | INFO     | trading_bot.ui | Incoming order request: {'api_key': '9sXLW22LZWemvwbNqrlmHfJLM95euYHk1zufgw7W7UXTZnegWJD6cQkyPAZhMQgd', 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'qty': '0.999', 'price': None, 'stop_price': None}
+2026-05-01T01:16:23 | INFO     | trading_bot.client | BinanceFuturesClient initialised (testnet=https://testnet.binancefuture.com)
+2026-05-01T01:16:23 | INFO     | trading_bot.orders | Placing order  symbol=BTCUSDT side=BUY type=MARKET qty=0.999 price=None stop=None
+2026-05-01T01:16:23 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01T01:16:23 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order HTTP/1.1" 200 None
+2026-05-01T01:16:23 | INFO     | trading_bot.orders | Order response: {'orderId': 13095842332, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'in4Ax6LpOmezcClRm3pMrX', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.9990', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777623386251}
+2026-05-01T01:16:23 | INFO     | trading_bot.ui | Order successful. Order ID: 13095842332
+2026-05-01T01:16:23 | INFO     | werkzeug | 127.0.0.1 - - [01/May/2026 01:16:23] "POST /api/order HTTP/1.1" 200 -

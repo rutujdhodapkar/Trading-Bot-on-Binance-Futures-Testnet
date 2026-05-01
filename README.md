@@ -52,6 +52,7 @@ pip install -r requirements.txt
 2. Log in / register
 3. Navigate to **API Management** → generate a new key pair
 4. Copy the **API Key** and **Secret Key**
+Note: I havve used demo key, (i prefer you to also use your demo key and not to use real key)
 
 ### 5. Set credentials
 
